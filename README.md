@@ -3,6 +3,14 @@
 **A watch that helps astronauts recognize changes, receive exposure alerts, and know when to get
 checked — connected to research tools on Earth.**
 
+## Team
+Built for the 2026 NASA Space Apps Challenge by:
+- Brenda Kurnia
+- Joseph Fujimoto
+- Vincent Chen
+- Valentina Ferrer
+- Frisko Gautama
+
 NASA Space Apps Challenge prototype. Python (standard library) backend with SQLite, and a
 dependency-free HTML/CSS/JavaScript front end. All devices are **simulated**: the proposed AEROL
 wristband and a connected personal dosimeter. No real hardware is connected, no message reaches a
